@@ -1,0 +1,20 @@
+# Test files
+**/*.test.ts
+**/*.test.tsx
+__tests__/
+jest.config.js
+
+# Development files
+.env.local
+.env*.local
+
+# Documentation
+*.md
+!README.md
+
+# CI/CD
+.github/
+
+# Node modules are handled by Vercel
+node_modules/
+
